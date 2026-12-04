@@ -60,8 +60,8 @@ quer dazu. Mit **Standard** neben dem Dichte-Regler kommst du jederzeit dahin zu
   Schäden an Maschine oder Material.
 - **Keine Firmware-Updates** am PP1 einspielen, auch nicht über Brothers App. Danach funktioniert
   die Verbindung möglicherweise nicht mehr.
-- Probleme mit der Verbindung? In Stickwerk unter *Maschine › Probleme beim Verbinden?* das
-  Protokoll speichern und weitergeben.
+- Fehler oder Idee? In Stickwerk unten in der Seitenleiste auf **Feedback senden** klicken, bei
+  Problemen mit der Maschine mit Verbindungsprotokoll.
 
 ## Lizenzen
 
