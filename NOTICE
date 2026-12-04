@@ -1,0 +1,37 @@
+Stickwerk
+Copyright 2026 Imagic Grafik GmbH
+Autor: Taiqi78 – https://www.instagram.com/taiqi78/
+
+Dieses Produkt enthält Software aus Respira:
+  Respira – Desktop controller for the Brother PP-1 SKiTCH embroidery machine
+  https://github.com/jhbruhn/respira
+  Copyright jhbruhn
+  Lizenz: Apache License 2.0 (siehe LICENSES/Respira-Apache-2.0.md)
+  Übernommener Stand: Commit 3e6a668 vom 29. März 2026
+
+  Übernommen sind das Bluetooth-Protokoll, der PES-Import, der PEN-Encoder und -Decoder,
+  die Maschinen- und Fehlercodes, die Brother-Garnfarben (src/core/, Liste in
+  src/core/README.md) sowie Teile der Build-Konfiguration und des Electron-Hauptprozesses.
+  Geänderte Dateien sind am Dateianfang gekennzeichnet.
+
+Die Stich-Engine (src/engine/) enthält Code, portiert aus ZigZag:
+  ZigZag – https://github.com/simpsoka/zigzag
+  Lizenz: Apache License 2.0 (siehe LICENSES/ZigZag-Apache-2.0.txt)
+  Gelesener Stand: Commit 76a3bbf vom 2. Dezember 2026
+  Portiert (von Rust nach TypeScript, vereinfacht): Satin aus Zeichenumrissen über die
+  chordal axis (cat.rs), Satinsäulen und Unterlage (satin.rs), Zerlegung in Teile,
+  Tatami-Füllung (fill.rs), Laufstich mit Ecken (stroke.rs, geom.rs) und Voreinstellungen.
+  Betroffene Dateien tragen am Anfang den Hinweis „Portiert aus ZigZag“.
+  Einzelheiten: src/engine/RECHERCHE.md
+
+PES-Dateien lesen und schreiben (src/formats/emb/) ist übernommen aus tsembroidery:
+  tsembroidery – https://github.com/GuillaumeMMM/tsembroidery
+  Copyright (c) 2025 Guillaume Meigniez
+  Lizenz: MIT License (siehe LICENSES/tsembroidery-MIT.txt)
+  Gelesener Stand: Commit bc17ba9 vom 15. Oktober 2026 (eine TypeScript-Übertragung von pyembroidery)
+  Übernommen: nur der PES/PEC-Teil. Änderungen sind im Code mit „Stickwerk:“ markiert,
+  Einzelheiten: src/formats/emb/README.md
+
+Zur Laufzeit genutzt (unverändert):
+  opentype.js – https://github.com/opentypejs/opentype.js – MIT License
+  React, Zustand, lucide-react, Tailwind CSS, Electron – MIT bzw. ISC License
