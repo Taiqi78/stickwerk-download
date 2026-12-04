@@ -6,7 +6,7 @@ jederzeit nochmal sticken. Mit Gurt-Modus für lange Texte auf Gurtband.
 
 Von Taiqi78 – [instagram.com/taiqi78](https://www.instagram.com/taiqi78/)
 
-![Stickwerk: Text gestalten](anleitung/gestalten.jpg)
+![Stickwerk: STICKWERK in Füllstich auf einem Gurt](anleitung/titel.jpg)
 
 ## Herunterladen
 
@@ -17,7 +17,7 @@ Von Taiqi78 – [instagram.com/taiqi78](https://www.instagram.com/taiqi78/)
 
 ## Anleitung
 
-📘 **[Benutzeranleitung als PDF](anleitung/Stickwerk-Anleitung.pdf)** (15 Seiten, mit Bildern):
+📘 **[Benutzeranleitung als PDF](anleitung/Stickwerk-Anleitung.pdf)** (18 Seiten, mit Bildern):
 Installieren, PP1 koppeln, Text gestalten, die richtige Stichart, Gurte, Sticken an der Maschine,
 Archiv und Hilfe bei Problemen.
 
@@ -36,6 +36,8 @@ Archiv und Hilfe bei Problemen.
 5. **Sticken:** Auf **Sticken starten** klicken und am PP1 die Start/Pause-Taste drücken.
    Anhalten geht nur an der Maschine. Danach kannst du die Stichposition ändern, weitersticken
    oder abbrechen.
+
+![Stickwerk: Text gestalten](anleitung/gestalten.jpg)
 
 ## Welche Stichart?
 
