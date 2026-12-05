@@ -17,7 +17,7 @@ Von Taiqi78 – [instagram.com/taiqi78](https://www.instagram.com/taiqi78/)
 
 ## Anleitung
 
-📘 **[Benutzeranleitung als PDF](anleitung/Stickwerk-Anleitung.pdf)** (18 Seiten, mit Bildern):
+📘 **[Benutzeranleitung als PDF](anleitung/Stickwerk-Anleitung.pdf)** (19 Seiten, mit Bildern):
 Installieren, PP1 koppeln, Text gestalten, die richtige Stichart, Gurte, Sticken an der Maschine,
 Archiv und Hilfe bei Problemen.
 
